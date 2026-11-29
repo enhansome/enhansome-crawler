@@ -50,7 +50,7 @@
                 "open_issues": 26,
                 "owner": "gnemoug",
                 "repo": "distribute_crawler",
-                "stars": 3233,
+                "stars": 3232,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:08.407Z"
@@ -121,10 +121,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T13:44:47Z",
-            "open_issues": 168,
+            "open_issues": 169,
             "owner": "scrapy",
             "repo": "scrapy",
-            "stars": 65668,
+            "stars": 65689,
             "topics": [
               "crawler",
               "crawling",
@@ -248,7 +248,7 @@
             "open_issues": 46,
             "owner": "MechanicalSoup",
             "repo": "MechanicalSoup",
-            "stars": 4900,
+            "stars": 4899,
             "topics": [
               "beautifulsoup",
               "mechanicalsoup",
@@ -675,7 +675,7 @@
             "open_issues": 43,
             "owner": "internetarchive",
             "repo": "heritrix3",
-            "stars": 3354,
+            "stars": 3355,
             "topics": [
               "heritrix",
               "java",
@@ -853,8 +853,8 @@
             "id": 8323037,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T09:15:30Z",
-            "open_issues": 22,
+            "last_commit": "2026-11-29T02:42:41Z",
+            "open_issues": 21,
             "owner": "Norconex",
             "repo": "crawler",
             "stars": 204,
@@ -1094,7 +1094,7 @@
             "open_issues": 131,
             "owner": "apify",
             "repo": "crawlee",
-            "stars": 26605,
+            "stars": 26612,
             "topics": [
               "apify",
               "automation",
@@ -1133,7 +1133,7 @@
             "open_issues": 30,
             "owner": "bda-research",
             "repo": "node-crawler",
-            "stars": 6795,
+            "stars": 6796,
             "topics": [
               "cheerio",
               "crawler",
@@ -1236,7 +1236,7 @@
             "open_issues": 1,
             "owner": "IonicaBizau",
             "repo": "scrape-it",
-            "stars": 4067,
+            "stars": 4066,
             "topics": [
               "node-scraper",
               "scraper",
@@ -1492,7 +1492,7 @@
             "open_issues": 0,
             "owner": "symfony",
             "repo": "dom-crawler",
-            "stars": 4023,
+            "stars": 4024,
             "topics": [
               "component",
               "php",
@@ -1685,7 +1685,7 @@
             "open_issues": 96,
             "owner": "gigablast",
             "repo": "open-source-search-engine",
-            "stars": 1604,
+            "stars": 1605,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:08.407Z"
@@ -1708,8 +1708,8 @@
             "id": 32202165,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T17:34:13Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-29T13:44:35Z",
+            "open_issues": 3,
             "owner": "xroche",
             "repo": "httrack",
             "stars": 4858,
@@ -1770,7 +1770,7 @@
             "open_issues": 8,
             "owner": "sparklemotion",
             "repo": "mechanize",
-            "stars": 4442,
+            "stars": 4443,
             "topics": [
               "ruby",
               "scraping",
@@ -1922,7 +1922,7 @@
             "open_issues": 0,
             "owner": "spider-rs",
             "repo": "spider",
-            "stars": 2864,
+            "stars": 2865,
             "topics": [
               "ai-agent",
               "automation",
@@ -2072,7 +2072,7 @@
             "open_issues": 195,
             "owner": "gocolly",
             "repo": "colly",
-            "stars": 25608,
+            "stars": 25609,
             "topics": [
               "crawler",
               "crawling",
@@ -2122,8 +2122,8 @@
             "id": 145790679,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:32:13Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-29T02:16:18Z",
+            "open_issues": 3,
             "owner": "MontFerret",
             "repo": "ferret",
             "stars": 6024,
@@ -2439,7 +2439,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:18:27.313Z",
+    "last_updated": "2026-11-29T18:46:05.599Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome web crawler,spider in different languages",
