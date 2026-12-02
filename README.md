@@ -21,14 +21,14 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## Python
 
-* [Scrapy](https://github.com/scrapy/scrapy) ⭐ 65,710 | 🐛 172 | 🌐 Python | 📅 2026-11-27 - A fast high-level screen scraping and web crawling framework.
-  * [Scrapy-Redis](https://github.com/rolando/scrapy-redis) ⭐ 5,651 | 🐛 47 | 🌐 Python | 📅 2026-11-28 - Redis-based components for Scrapy.
+* [Scrapy](https://github.com/scrapy/scrapy) ⭐ 65,735 | 🐛 174 | 🌐 Python | 📅 2026-12-01 - A fast high-level screen scraping and web crawling framework.
+  * [Scrapy-Redis](https://github.com/rolando/scrapy-redis) ⭐ 5,650 | 🐛 47 | 🌐 Python | 📅 2026-11-28 - Redis-based components for Scrapy.
   * [distribute\_crawler](https://github.com/gnemoug/distribute_crawler) ⭐ 3,232 | 🐛 26 | 🌐 Python | 📅 2017-04-18 - Uses scrapy,redis, mongodb,graphite to create a distributed spider.
   * [scrapy-cluster](https://github.com/istresearch/scrapy-cluster) ⚠️ Archived - Uses Redis and Kafka to create a distributed on demand scraping cluster.
   * [django-dynamic-scraper](https://github.com/holgerd77/django-dynamic-scraper) ⭐ 1,151 | 🐛 40 | 🌐 Python | 📅 2022-02-19 - Creating Scrapy scrapers via the Django admin interface.
 * [you-get](https://github.com/soimort/you-get) ⭐ 56,844 | 🐛 382 | 🌐 Python | 📅 2026-11-15 -  Dumb downloader that scrapes the web.
 * [pyspider](https://github.com/binux/pyspider) ⚠️ Archived - A powerful spider system.
-* [newspaper](https://github.com/codelucas/newspaper) ⭐ 15,189 | 🐛 513 | 🌐 Python | 📅 2026-10-26 - News, full-text, and article metadata extraction in Python 3
+* [newspaper](https://github.com/codelucas/newspaper) ⭐ 15,191 | 🐛 513 | 🌐 Python | 📅 2026-12-01 - News, full-text, and article metadata extraction in Python 3
 * [portia](https://github.com/scrapinghub/portia) ⚠️ Archived - Visual scraping for Scrapy.
 * [MechanicalSoup](https://github.com/hickford/MechanicalSoup) ⭐ 4,899 | 🐛 46 | 🌐 Python | 📅 2026-10-07 - A Python library for automating interaction with websites.
 * [RoboBrowser](https://github.com/jmcarp/robobrowser) ⭐ 3,684 | 🐛 58 | 🌐 Python | 📅 2020-09-10 - A simple, Pythonic library for browsing the web without a standalone web browser.
@@ -48,17 +48,17 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## Java
 
-* [Webmagic](https://github.com/code4craft/webmagic) ⭐ 11,654 | 🐛 367 | 🌐 Java | 📅 2025-12-20 - A scalable crawler framework.
-* [spider-flow](https://github.com/ssssssss-team/spider-flow) ⭐ 11,362 | 🐛 24 | 🌐 Java | 📅 2023-06-14 - A visual spider framework, it's so good that you don't need to write any code to crawl the website.
-* [Crawler4j](https://github.com/yasserg/crawler4j) ⭐ 4,617 | 🐛 189 | 🌐 Java | 📅 2021-11-04 - Simple and lightweight web crawler.
-* [Heritrix3](https://github.com/internetarchive/heritrix3) ⭐ 3,356 | 🐛 43 | 🌐 Java | 📅 2026-11-27 -  Extensible, web-scale, archival-quality web crawler project.
+* [Webmagic](https://github.com/code4craft/webmagic) ⭐ 11,652 | 🐛 367 | 🌐 Java | 📅 2025-12-20 - A scalable crawler framework.
+* [spider-flow](https://github.com/ssssssss-team/spider-flow) ⭐ 11,363 | 🐛 24 | 🌐 Java | 📅 2023-06-14 - A visual spider framework, it's so good that you don't need to write any code to crawl the website.
+* [Crawler4j](https://github.com/yasserg/crawler4j) ⭐ 4,617 | 🐛 188 | 🌐 Java | 📅 2021-11-04 - Simple and lightweight web crawler.
+* [Heritrix3](https://github.com/internetarchive/heritrix3) ⭐ 3,358 | 🐛 41 | 🌐 Java | 📅 2026-12-02 -  Extensible, web-scale, archival-quality web crawler project.
 * [WebCollector](https://github.com/CrawlScript/WebCollector) ⭐ 3,073 | 🐛 63 | 🌐 Java | 📅 2026-02-10 - Simple interfaces for crawling the Web,you can setup a multi-threaded web crawler in less than 5 minutes.
 * [Gecco](https://github.com/xtuhcy/gecco) ⭐ 2,508 | 🐛 6 | 🌐 Java | 📅 2026-10-09 - A easy to use lightweight web crawler
-* [SeimiCrawler](https://github.com/zhegexiaohuozi/SeimiCrawler) ⭐ 1,984 | 🐛 30 | 🌐 Java | 📅 2026-11-17 - An agile, distributed crawler framework.
-* [StormCrawler](http://github.com/DigitalPebble/storm-crawler/) ⭐ 1,014 | 🐛 8 | 🌐 Java | 📅 2026-11-30 - An open source collection of resources for building low-latency, scalable web crawlers on Apache Storm
+* [SeimiCrawler](https://github.com/zhegexiaohuozi/SeimiCrawler) ⭐ 1,983 | 🐛 30 | 🌐 Java | 📅 2026-11-17 - An agile, distributed crawler framework.
+* [StormCrawler](http://github.com/DigitalPebble/storm-crawler/) ⭐ 1,014 | 🐛 9 | 🌐 Java | 📅 2026-12-01 - An open source collection of resources for building low-latency, scalable web crawlers on Apache Storm
 * [ACHE Crawler](https://github.com/ViDA-NYU/ache) ⭐ 484 | 🐛 42 | 🌐 Java | 📅 2025-08-31 - An easy to use web crawler for domain-specific search.
 * [Spark-Crawler](https://github.com/USCDataScience/sparkler) ⭐ 419 | 🐛 2 | 🌐 Python | 📅 2026-10-21 - Evolving Apache Nutch to run on Spark.
-* [Norconex Web Crawler](https://github.com/Norconex/collector-http) ⭐ 204 | 🐛 22 | 🌐 Java | 📅 2026-11-30 - Norconex HTTP Collector is a full-featured web crawler (or spider) that can manipulate and store collected data into a repository of your choice (e.g. a search engine). Can be used as a stand alone application or be embedded into Java applications.
+* [Norconex Web Crawler](https://github.com/Norconex/collector-http) ⭐ 204 | 🐛 23 | 🌐 Java | 📅 2026-12-01 - Norconex HTTP Collector is a full-featured web crawler (or spider) that can manipulate and store collected data into a repository of your choice (e.g. a search engine). Can be used as a stand alone application or be embedded into Java applications.
 * [webBee](https://github.com/pkwenda/webBee) ⭐ 193 | 🐛 30 | 🌐 Java | 📅 2023-12-16 - A DFS web spider.
 * [Apache Nutch](http://nutch.apache.org/) - Highly extensible, highly scalable web crawler for production environment.
   * [anthelion](https://github.com/yahoo/anthelion) ⚠️ Archived - A plugin for Apache Nutch to crawl semantic annotations within HTML pages.
@@ -72,7 +72,7 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 * [DotnetSpider](https://github.com/zlzforever/DotnetSpider) ⭐ 4,139 | 🐛 6 | 🌐 C# | 📅 2026-04-03 - This is a cross platfrom, ligth spider develop by C#.
 * [Hawk](https://github.com/ferventdesert/Hawk) ⭐ 3,202 | 🐛 67 | 🌐 C# | 📅 2019-12-21 - Advanced Crawler and ETL tool written in C#/WPF.
-* [Abot](https://github.com/sjdirect/abot) ⭐ 2,307 | 🐛 9 | 🌐 C# | 📅 2026-07-17 - C# web crawler built for speed and flexibility.
+* [Abot](https://github.com/sjdirect/abot) ⭐ 2,306 | 🐛 9 | 🌐 C# | 📅 2026-07-17 - C# web crawler built for speed and flexibility.
 * [Infinity Crawler](https://github.com/TurnerSoftware/InfinityCrawler) ⭐ 251 | 🐛 12 | 🌐 C# | 📅 2023-12-15 - A simple but powerful web crawler library in C#.
 * [SkyScraper](https://github.com/JonCanning/SkyScraper) ⭐ 59 | 🐛 1 | 🌐 C# | 📅 2016-08-26 - An asynchronous web scraper / web crawler using async / await and Reactive Extensions.
 * [ccrawler](http://www.findbestopensource.com/product/ccrawler) - Built in C# 3.5 version. it contains a simple extension of web content categorizer, which can separate between the web page depending on their content.
@@ -80,16 +80,16 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## JavaScript
 
-* [crawlee](https://github.com/apify/crawlee) ⭐ 26,619 | 🐛 125 | 🌐 TypeScript | 📅 2026-11-30 - A web scraping and browser automation library for Node.js that helps you build reliable crawlers. Fast.
-* [node-crawler](https://github.com/bda-research/node-crawler) ⭐ 6,796 | 🐛 30 | 🌐 TypeScript | 📅 2026-06-18 - Node-crawler has clean,simple api.
+* [crawlee](https://github.com/apify/crawlee) ⭐ 26,635 | 🐛 123 | 🌐 TypeScript | 📅 2026-12-02 - A web scraping and browser automation library for Node.js that helps you build reliable crawlers. Fast.
+* [node-crawler](https://github.com/bda-research/node-crawler) ⭐ 6,795 | 🐛 30 | 🌐 TypeScript | 📅 2026-06-18 - Node-crawler has clean,simple api.
 * [x-ray](https://github.com/lapwinglabs/x-ray) ⭐ 5,897 | 🐛 74 | 🌐 JavaScript | 📅 2026-08-31 - Web scraper with pagination and crawler support.
-* [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) ⭐ 5,628 | 🐛 33 | 🌐 JavaScript | 📅 2023-04-29 - Headless Chrome crawls with jQuery support
+* [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) ⭐ 5,629 | 🐛 33 | 🌐 JavaScript | 📅 2023-04-29 - Headless Chrome crawls with jQuery support
 * [node-osmosis](https://github.com/rchipka/node-osmosis) ⭐ 4,098 | 🐛 114 | 🌐 JavaScript | 📅 2023-12-13 - HTML/XML parser and web scraper for Node.js.
 * [scrape-it](https://github.com/IonicaBizau/scrape-it) ⭐ 4,067 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-20 - A Node.js scraper for humans.
 * [scraperjs](https://github.com/ruipgil/scraperjs) ⭐ 3,711 | 🐛 27 | 🌐 JavaScript | 📅 2020-10-18 - A complete and versatile web scraper.
 * [simplecrawler](https://github.com/cgiffard/node-simplecrawler) ⚠️ Archived - Event driven web crawler.
 * [web-scraper-chrome-extension](https://github.com/martinsbalodis/web-scraper-chrome-extension) ⭐ 1,363 | 🐛 129 | 🌐 JavaScript | 📅 2018-10-29 - Web data extraction tool implemented as chrome extension.
-* [webster](https://github.com/zhuyingda/webster) ⭐ 559 | 🐛 2 | 🌐 JavaScript | 📅 2025-03-12 - A reliable web crawling framework which can scrape ajax and js rendered content in a web page.
+* [webster](https://github.com/zhuyingda/webster) ⭐ 558 | 🐛 2 | 🌐 JavaScript | 📅 2025-03-12 - A reliable web crawling framework which can scrape ajax and js rendered content in a web page.
 * [supercrawler](https://github.com/brendonboshell/supercrawler) ⭐ 381 | 🐛 23 | 🌐 JavaScript | 📅 2022-12-30 - Define custom handlers to parse content. Obeys robots.txt, rate limits and concurrency limits.
 * [js-crawler](https://github.com/antivanov/js-crawler) ⭐ 256 | 🐛 14 | 🌐 TypeScript | 📅 2026-04-15 - Web crawler for Node.JS, both HTTP and HTTPS are supported.
 * [Squidwarc](https://github.com/n0tan3rd/squidwarc) ⭐ 178 | 🐛 11 | 🌐 JavaScript | 📅 2020-05-19 - High fidelity, user scriptable, archival crawler that uses Chrome or Chromium with or without a head
@@ -100,7 +100,7 @@ A collection of awesome web crawler,spider and resources in different languages.
   * [laravel-goutte](https://github.com/dweidner/laravel-goutte) ⚠️ Archived - Laravel 5 Facade for Goutte.
 * [dom-crawler](https://github.com/symfony/dom-crawler) ⭐ 4,024 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - The DomCrawler component eases DOM navigation for HTML and XML documents.
 * [spatie/crawler](https://github.com/spatie/crawler) ⭐ 2,826 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - An easy to use, powerful crawler implemented in PHP. Can execute Javascript.
-* [QueryList](https://github.com/jae-jae/QueryList) ⭐ 2,689 | 🐛 4 | 🌐 PHP | 📅 2026-10-20 - The progressive PHP crawler framework.
+* [QueryList](https://github.com/jae-jae/QueryList) ⭐ 2,689 | 🐛 4 | 🌐 PHP | 📅 2026-12-01 - The progressive PHP crawler framework.
 * [php-spider](https://github.com/mvdbos/php-spider) ⭐ 1,337 | 🐛 5 | 🌐 PHP | 📅 2026-11-02 - A configurable and extensible PHP web spider.
 * [PHPScraper](https://github.com/spekulatius/PHPScraper) ⭐ 588 | 🐛 27 | 🌐 PHP | 📅 2026-09-08 - PHPScraper is a scraper & crawler built for simplicity.
 * [pspider](https://github.com/hightman/pspider) ⭐ 265 | 🐛 1 | 🌐 PHP | 📅 2015-09-16 - Parallel web crawler written in PHP.
@@ -112,7 +112,7 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## C
 
-* [httrack](https://github.com/xroche/httrack) ⭐ 4,860 | 🐛 4 | 🌐 C | 📅 2026-11-30 - Copy websites to your computer.
+* [httrack](https://github.com/xroche/httrack) ⭐ 4,864 | 🐛 6 | 🌐 C | 📅 2026-12-02 - Copy websites to your computer.
 
 ## Ruby
 
@@ -126,12 +126,12 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## Rust
 
-* [spider](https://github.com/spider-rs/spider) ⭐ 2,866 | 🐛 0 | 🌐 Rust | 📅 2026-11-30 - The fastest web crawler and indexer.
+* [spider](https://github.com/spider-rs/spider) ⭐ 2,868 | 🐛 0 | 🌐 Rust | 📅 2026-12-01 - The fastest web crawler and indexer.
 * [crawler](https://github.com/a11ywatch/crawler) ⚠️ Archived - A gRPC web indexer turbo charged for performance.
 
 ## R
 
-* [rvest](https://github.com/hadley/rvest) ⭐ 1,525 | 🐛 18 | 🌐 R | 📅 2026-11-30 - Simple web scraping for R.
+* [rvest](https://github.com/hadley/rvest) ⭐ 1,525 | 🐛 12 | 🌐 R | 📅 2026-12-01 - Simple web scraping for R.
 
 ## Erlang
 
@@ -143,10 +143,10 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ## Go
 
-* [colly](https://github.com/asciimoo/colly) ⭐ 25,610 | 🐛 195 | 🌐 Go | 📅 2026-10-16 - Fast and Elegant Scraping Framework for Gophers.
+* [colly](https://github.com/asciimoo/colly) ⭐ 25,613 | 🐛 195 | 🌐 Go | 📅 2026-12-01 - Fast and Elegant Scraping Framework for Gophers.
 * [pholcus](https://github.com/henrylee2cn/pholcus) ⭐ 7,585 | 🐛 4 | 🌐 Go | 📅 2026-08-24 -  A distributed, high concurrency and powerful web crawler.
-* [ferret](https://github.com/MontFerret/ferret) ⭐ 6,023 | 🐛 3 | 🌐 Go | 📅 2026-11-30 - Declarative web scraping.
-* [Hakrawler](https://github.com/hakluke/hakrawler) ⭐ 5,173 | 🐛 9 | 🌐 Go | 📅 2026-08-05 - Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application
+* [ferret](https://github.com/MontFerret/ferret) ⭐ 6,023 | 🐛 20 | 🌐 Go | 📅 2026-12-02 - Declarative web scraping.
+* [Hakrawler](https://github.com/hakluke/hakrawler) ⭐ 5,174 | 🐛 9 | 🌐 Go | 📅 2026-08-05 - Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application
 * [dht](https://github.com/shiyanhui/dht) ⭐ 2,768 | 🐛 13 | 🌐 Go | 📅 2021-08-17 - BitTorrent DHT Protocol && DHT Spider.
 * [gocrawl](https://github.com/PuerkitoBio/gocrawl) ⭐ 2,050 | 🐛 6 | 🌐 Go | 📅 2021-05-19 - Polite, slim and concurrent web crawler.
 * [go\_spider](https://github.com/hu17889/go_spider) ⭐ 1,813 | 🐛 22 | 🌐 Go | 📅 2017-11-16 - An awesome Go concurrent Crawler(spider) framework.
@@ -164,4 +164,4 @@ A collection of awesome web crawler,spider and resources in different languages.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
